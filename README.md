@@ -3,3 +3,7 @@
   <img src="https://komarev.com/ghpvc/?username=robocynical&color=yellow&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
+<p align="center">
+  <img src="https://files.catbox.moe/qlmksb.png" alt="" width="500">
+</p>
+
