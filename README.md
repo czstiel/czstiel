@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=robocynical&color=yellow&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=robocynical&color=1f9400&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 <p align="center">
