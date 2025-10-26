@@ -36,5 +36,12 @@
   <img src="https://files.catbox.moe/8ybllj.png" alt="Bottom image" width="600">
 </p>
 
-https://files.catbox.moe/3w9yf2.gif
-https://files.catbox.moe/k5ct80.gif
+<p align="center">
+  <img src="https://files.catbox.moe/k5ct80.gif" alt="Image 1" width="200">
+</p>
+
+<p align="center">
+  <img src="https://files.catbox.moe/ux9g4x.gif" alt="Image 1" width="205">
+  <img src="https://files.catbox.moe/bfc2dr.gif" alt="Image 2" width="200">
+  <img src="https://files.catbox.moe/3w9yf2.gif" alt="Image 3" width="200">
+</p>
