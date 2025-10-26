@@ -25,7 +25,16 @@
   <img src="https://files.catbox.moe/ep1u8t.jpg" alt="Top image" width="800">
 </p>
 
+
+<p align="center">
+  <img src="https://files.catbox.moe/4ey25o.png" alt="Image 1" width="200">
+  <img src="https://files.catbox.moe/bdj52b.jpg" alt="Image 2" width="200">
+  <img src="https://files.catbox.moe/xulejs.jpg" alt="Image 3" width="200">
+  <img src="https://files.catbox.moe/49rp4p.jpg" alt="Image 4" width="200">
+</p>
 <p align="center">
   <img src="https://files.catbox.moe/8ybllj.png" alt="Bottom image" width="600">
 </p>
 
+https://files.catbox.moe/3w9yf2.gif
+https://files.catbox.moe/k5ct80.gif
