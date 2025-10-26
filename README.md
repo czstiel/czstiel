@@ -22,10 +22,10 @@
 
 
 <p align="center">
-  <img src="https://files.catbox.moe/ep1u8t.jpg" alt="Centered image" width="800">
+  <img src="https://files.catbox.moe/ep1u8t.jpg" alt="Top image" width="800">
 </p>
-
 
 <p align="center">
-<img src="https://files.catbox.moe/uo9i61.png" width="550" height="auto">
+  <img src="https://files.catbox.moe/8ybllj.png" alt="Bottom image" width="600">
 </p>
+
