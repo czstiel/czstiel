@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://files.catbox.moe/1378rh.png" alt="Image 1" width="125">
+  <img src="https://files.catbox.moe/1vjzak.gif" alt="GIF 1" width="150">
+  <img src="https://files.catbox.moe/bn5j77.gif" alt="GIF 2" width="300">
+  <img src="https://files.catbox.moe/4odbr3.gif" alt="GIF 3" width="310">
+</p>
 
 <div align="center">
   <img src="https://files.catbox.moe/89161l.png" alt="Centered image">
@@ -7,6 +13,13 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=robocynical&color=1f9400&label=PROFILE+VIEWS" alt="Profile views">
 </p>
+<p align="center">
+  <img src="https://files.catbox.moe/f930o7.jpg" alt="Image 1" width="200">
+  <img src="https://files.catbox.moe/eg55bo.png" alt="Image 2" width="200">
+  <img src="https://files.catbox.moe/se4060.jpg" alt="Image 3" width="200">
+  <img src="https://files.catbox.moe/vu4z7f.png" alt="Image 4" width="200">
+</p>
+
 
 <p align="center">
   <img src="https://files.catbox.moe/ep1u8t.jpg" alt="Centered image" width="800">
