@@ -46,8 +46,9 @@
 
 <p align="center">
   <img src="https://files.catbox.moe/662r0l.jpg" alt="Image 1" width="100" height="150">
+   <a href="https://rentry.co/robocynical" target="_blank">
   <img src="https://files.catbox.moe/7ligr0.png" alt="Image 2" width="275" height="150">
-
+   </a>
   <img src="https://files.catbox.moe/5c3rxl.png" alt="Image 3" width="275" height="150">
   <img src="https://files.catbox.moe/f8z9ij.jpg" alt="Image 4" width="100" height="150">
 </p>
