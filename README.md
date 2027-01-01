@@ -1,4 +1,4 @@
-<img width="700" alt="image" src="https://i.postimg.cc/SxBPL1QG/IMG-0768.jpg" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/0ade8a05-dfd9-40e7-bc49-5be77830b767" />
  ⠀<sub>art credit: @johnssoap.</sub>
 
 <div align=center>
